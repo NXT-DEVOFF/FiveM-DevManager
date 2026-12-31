@@ -12,9 +12,9 @@ Code source et documentation technique publique de **FiveM DevManager**, une pla
 
 [![▶ Regarder le teaser vertical FiveM DevManager](assets/images/fivem-devmgr-banner-og.png)](assets/video/fivem-devmgr-teaser-vertical.mp4)
 
-**▶ Teaser vertical 15 s** — MP4, 1080 × 1920, sans audio · [Ouvrir la vidéo](assets/video/fivem-devmgr-teaser-vertical.mp4) · [Télécharger](https://github.com/NXT-DEVOFF/fivem-devmanager/raw/main/assets/video/fivem-devmgr-teaser-vertical.mp4)
+**▶ Teaser vertical 15 s** — MP4, 1080 × 1920, sans audio · [Ouvrir la vidéo](assets/video/fivem-devmgr-teaser-vertical.mp4) · [Télécharger](https://github.com/NXT-DEVOFF/FiveM-DevManager/raw/main/assets/video/fivem-devmgr-teaser-vertical.mp4)
 
-**Présentation 16:9** — [Ouvrir la vidéo](assets/video/fivem-devmgr-presentation.webm) · [Télécharger](https://github.com/NXT-DEVOFF/fivem-devmanager/raw/main/assets/video/fivem-devmgr-presentation.webm)
+**Présentation 16:9** — [Ouvrir la vidéo](assets/video/fivem-devmgr-presentation.webm) · [Télécharger](https://github.com/NXT-DEVOFF/FiveM-DevManager/raw/main/assets/video/fivem-devmgr-presentation.webm)
 
 > GitHub n'affiche pas les MP4 du dépôt dans un lecteur intégré au Markdown. La miniature ci-dessus sert de bouton de lecture et ouvre le lecteur GitHub ; les fichiers restent téléchargeables. Tous les visuels et vidéos sont documentés dans [assets/README.md](assets/README.md).
 
